@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<panorama apprev="20995" id="node1" hassounds="0" appversion="7.1.9">
+  <input overlap="1" height="2752" width="2752" levelbiashidpi="1.000" levelbias="0.400" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" levelingroll="0" levelingpitch="0">
+    <level preload="0" height="2752" width="2752" predecode="0"/>
+    <level preload="0" height="1376" width="1376" predecode="0"/>
+    <level preload="0" height="688" width="688" predecode="0"/>
+    <level preload="1" height="344" width="344" predecode="1"/>
+    <preview color="0x808080" strip="1"/>
+  </input>
+  <view fovmode="2" pannorth="191.5">
+    <start tilt="-13.713" pan="-114.643" fov="125.271" projection="4"/>
+    <flyin tilt="-90" pan="0" fov="170" projection="9"/>
+    <min tilt="-80" pan="0" fovpixel="2"/>
+    <max tilt="90" scaletofit="1" fovfisheye="360" fovstereographic="330" pan="360" fov="140"/>
+  </view>
+  <userdata copyright="" heading="191.5" customnodeid="" nodeid="node1" info="" latitude="52.163153" altitude="70.10" title="" author="" longitude="9.080006" tags="panos" comment="" datetime="05.08.25 17:53" source="" description=""/>
+  <hotspots smoothmovement="0" height="20" width="180" wordwrap="1">
+    <label backgroundalpha="1" height="20" width="180" wordwrap="1" backgroundcolor="0xffffff" border="1" bordercolor="0x000000" textalpha="1" textcolor="0x000000" background="1" borderalpha="1" borderradius="1" enabled="1"/>
+    <polystyle backgroundalpha="0.25098" handcursor="1" mode="0" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff"/>
+    <hotspot title="🔆 Dachbereich" id="Point02" skinid="ht_info" tilt="73.94" url="" target="" pan="-128.44" description="10x LED-Mini-Leuchten im Dachhimmel, für angenehmes, gleichmäßiges Lichtambiente."/>
+    <hotspot title="💡 Bankbeleuchtung" id="Point03" skinid="ht_info" tilt="-29.95" url="" target="" pan="-104.74" description="LED-Beleuchtung unter den Holzbänken&#xa;Sorgt für indirektes Licht und eine moderne Atmosphäre.&#xa;"/>
+    <hotspot title="🪵 Wandverkleidung" id="Point01" skinid="ht_info" tilt="0.58" url="" target="" pan="-171.17" description="Innenverkleidung: Fichte oder Thermoholz&#xa;Hochwertige Holzverkleidung für optimales Saunaklima."/>
+    <hotspot title="🔥 Ofen" id="Point04" skinid="ht_info" tilt="-49.81" url="" target="" pan="-293.69" description="Elektroofen oder Holzofen möglich&#xa;Wahl zwischen klassischer oder elektrischer Befeuerung."/>
+    <hotspot title="Steuerung " id="Point05" skinid="ht_info" tilt="-5.96" url="" target="" pan="-106.22" description="📟 Steuerung – Standard&#xa;Elektronische Standard-Steuerung für Elektroofen&#xa;Einfach und zuverlässig steuerbar.&#xa;&#xa;🧠 Steuerung – Combi&#xa;Elektronische Combi-Steuerung&#xa;Ideal für zusätzliche Funktionen wie Dampf.&#xa;&#xa;📶 Smarte Steuerung&#xa;WiFi-Saunasteuerung&#xa;Sauna bequem per App oder Fernzugriff steuern.&#xa;"/>
+    <hotspot title="🚪 Eingangstür" id="Point06" skinid="ht_info" tilt="-30.55" url="" target="" pan="-91.48" description="Wahlweise: Sicherheitstür aus Glas oder Holztür mit Schloss&#xa;Individuell anpassbar an Stil &amp; Sicherheitsansprüche."/>
+    <hotspot title="🪑 Sitz- &amp; Liegefläche" id="Point07" skinid="ht_info" tilt="-29.59" url="" target="" pan="-198.61" description="Holzbänke &amp; Rückenlehnen aus Espe &amp; Erle&#xa;Qualitatives Holz für Komfort &amp; lange Haltbarkeit."/>
+    <hotspot title="📏 Maße Liegefläche" id="Point08" skinid="ht_info" tilt="-16.66" url="" target="" pan="-261.97" description="Länge: 205 cm &#xa;Breite: 55 cm&#xa;Ideal für entspanntes Liegen oder Sitzen."/>
+    <hotspot title="💡Innenbeleuchtung" id="Point09" skinid="ht_info" tilt="15" url="" target="" pan="-113" description="Innenbeleuchttung oberhalb der Eingangstür"/>
+  </hotspots>
+  <media/>
+  <transition zoomin="0" zoomafterinfov="140" zoomout="0" delay="none" blendtime="1" zoomspeed="2" zoomafteroutfov="40" zoomfov="40" zoomoutpause="1" type="crossdissolve" softedge="0" enabled="1" blendcolor="0x000000"/>
+  <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+  <control contextprojections="0" simulatemass="1" hideabout="0" invertcontrol="1" sensitivity="8" zoomcentercursor="1" contextvr="1" lockedmouse="0" rubberband="0" lockedkeyboardzoom="0" dblclickfullscreen="0" invertwheel="0" contextfullscreen="1" lockedkeyboard="0" speedwheel="1" lockedwheel="0"/>
+  <projectuserdata copyright="" title="" author="" tags="" comment="" description=""/>
+</panorama>
